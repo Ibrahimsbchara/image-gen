@@ -1,0 +1,18 @@
+# Database (contains personal data)
+data/
+
+# Generated output images
+output/
+
+# Temp uploads
+uploads/
+
+# Test files
+test_output.jpg
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PHP logs
+*.log
